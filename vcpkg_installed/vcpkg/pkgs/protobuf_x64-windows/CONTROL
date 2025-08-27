@@ -1,0 +1,7 @@
+Package: protobuf
+Version: 5.29.3
+Depends: abseil, utf8-range, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: aa89a2ecef72b3550d3b0c0659a291f1c9ce992b4335dce9d8a2b87d8a965740
+Description: Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.

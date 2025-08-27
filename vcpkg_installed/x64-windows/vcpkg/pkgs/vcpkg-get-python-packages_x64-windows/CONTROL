@@ -1,0 +1,5 @@
+Package: vcpkg-get-python-packages
+Version: 2024-09-29
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ad060caa2fd387f0bc54d89012bf6515bbfd5ac26768d38b7ad7d0a99db9c29c

@@ -1,0 +1,7 @@
+Package: quirc
+Version: 1.2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 000933a3322a596e6fcce851748be248bf0ce4bd7385a31405e66130810826d7
+Description: quirc is one of the C library available for scanning QR Codes

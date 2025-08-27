@@ -1,0 +1,15 @@
+Package: opencv
+Version: 4.10.0
+Port-Version: 3
+Depends: opencv4
+Architecture: x64-windows
+Multi-Arch: same
+Abi: fb428947344655228fd4cd89dcb39652ca33d16ef05fda193ead6166e9a71d6f
+Description: computer vision library
+
+Package: opencv
+Feature: ffmpeg
+Depends: opencv4
+Architecture: x64-windows
+Multi-Arch: same
+Description: ffmpeg support for opencv

@@ -1,0 +1,7 @@
+Package: vcpkg-tool-meson
+Version: 1.6.1
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0e5c56e305bfbc20e52f36f8543912fdeb163136f87607b336180f56c170f927
+Description: Meson build system

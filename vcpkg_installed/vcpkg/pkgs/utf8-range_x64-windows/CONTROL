@@ -1,0 +1,7 @@
+Package: utf8-range
+Version: 5.29.3
+Depends: abseil, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 2ceabbec475245e2ff2d0a5dbc889007ccd155133b1c6ff5c8d761ea1b9de0c0
+Description: Fast UTF-8 validation with Range algorithm (NEON+SSE4+AVX2)

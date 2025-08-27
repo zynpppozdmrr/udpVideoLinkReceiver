@@ -1,0 +1,8 @@
+Package: spdlog
+Version: 1.15.1
+Port-Version: 1
+Depends: fmt, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b60d1c0fb670eadb7313040cd49f239b6478ebfd6819fcd1fcf7ec9307e6152d
+Description: Very fast, header-only/compiled, C++ logging library.

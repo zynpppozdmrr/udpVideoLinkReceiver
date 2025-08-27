@@ -1,0 +1,7 @@
+Package: pkgconf
+Version: 2.4.3
+Depends: vcpkg-tool-meson
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e750bddc627b3079b3be857593f46bce1cfa7d951b2a7375e66e4de766bec794
+Description: pkgconf is a program which helps to configure compiler and linker flags for development libraries. It is similar to pkg-config from freedesktop.org.
